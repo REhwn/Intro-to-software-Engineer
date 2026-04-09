@@ -240,7 +240,7 @@ public class PatientService {
                 String patientId = rs.getString("patientId");
                 int count = rs.getInt("count");
 
-                if (count <= 5) { // adjust if needed
+                if (count <= 1) { // adjust if needed
                     result.add(patientId);
                 }
             }
